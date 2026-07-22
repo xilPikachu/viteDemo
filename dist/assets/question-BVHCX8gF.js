@@ -1,0 +1,1 @@
+import{a as e,c as t,i as n,l as r,n as i,o as a,r as o,s,t as c}from"./index-fDWSyVV9.js";var l={};function u(c,l){let u=t(`router-link`),d=t(`router-view`);return s(),n(i,null,[l[1]||=o(`div`,null,`列表`,-1),a(u,{to:`/question/oa`},{default:r(()=>[...l[0]||=[e(`OA`,-1)]]),_:1}),a(d)],64)}var d=c(l,[[`render`,u]]);export{d as default};

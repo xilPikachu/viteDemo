@@ -1,0 +1,1 @@
+import{i as e,s as t,t as n}from"./index-fDWSyVV9.js";var r={},i={class:`component-name`};function a(n,r){return t(),e(`div`,i,`index`)}var o=n(r,[[`render`,a],[`__scopeId`,`data-v-a7cd1f52`]]);export{o as default};
