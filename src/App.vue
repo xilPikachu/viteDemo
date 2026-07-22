@@ -1,8 +1,5 @@
-<script setup lang="ts">
-import HelloWorld from './components/HelloWorld.vue'
-</script>
+<script setup lang="ts"></script>
 
 <template>
-  <div>Hello, Vue!3</div>
-  <HelloWorld />
+  <router-view></router-view>
 </template>
