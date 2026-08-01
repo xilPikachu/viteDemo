@@ -1,4 +1,4 @@
-import { createRouter, createWebHistory, type RouteRecordRaw } from 'vue-router'
+import { createRouter, createWebHashHistory, type RouteRecordRaw } from 'vue-router'
 
 const routes: RouteRecordRaw[] = [
   {
@@ -6,6 +6,12 @@ const routes: RouteRecordRaw[] = [
     name: 'Index',
     meta: { title: '首页' },
     component: () => import('@/views/index.vue'),
+  },
+  {
+    path: '/axios',
+    name: 'Axios',
+    meta: { title: '首页' },
+    component: () => import('@/views/axios.vue'),
   },
   {
     path: '/question',
@@ -21,11 +27,71 @@ const routes: RouteRecordRaw[] = [
       },
     ],
   },
+  {
+    path: '/numofSubArrays',
+    name: 'NumofSubArrays',
+    component: ()=>import('@/views/likou/slidingWindow/numofSubArrays.vue')
+  },
+  {
+    path: '/minimumRecolors',
+    name: 'MinimumRecolors',
+    component: ()=>import('@/views/likou/slidingWindow/minimumRecolors.vue')
+  },
+  {
+    path: '/getAverages',
+    name: 'GetAverages',
+    component: ()=>import('@/views/likou/slidingWindow/getAverages.vue')
+  },
+  {
+    path: '/maxSum',
+    name: 'MaxSum',
+    component: ()=>import('@/views/likou/slidingWindow/maxSum.vue')
+  },
+  {
+    path: '/maximumSubarraySum',
+    name: 'MaximumSubarraySum',
+    component: ()=>import('@/views/likou/slidingWindow/maximumSubarraySum.vue')
+  },
+  {
+    path: '/maxScore',
+    name: 'MaxScore',
+    component: ()=>import('@/views/likou/slidingWindow/maxScore.vue')
+  },
+  {
+    path: '/binary/searchRange',
+    name: 'SearchRange',
+    component: ()=>import('@/views/likou/binary/searchRange.vue')
+  },
+  {
+    path: '/binary/searchInsert',
+    name: 'SearchInsert',
+    component: ()=>import('@/views/likou/binary/searchInsert.vue')
+  },
+  {
+    path: '/binary/search',
+    name: 'Search',
+    component: ()=>import('@/views/likou/binary/search.vue')
+  },
+  {
+    path: '/binary/nextGreatestLetter',
+    name: 'NextGreatestLetter',
+    component: ()=>import('@/views/likou/binary/nextGreatestLetter.vue')
+  },
+  {
+    path: '/binary/maximumCount',
+    name: 'MaximumCount',
+    component: ()=>import('@/views/likou/binary/maximumCount.vue')
+  },
+  {
+    path: '/binary/findTheDistanceValue',
+    name: 'FindTheDistanceValue',
+    component: ()=>import('@/views/likou/binary/findTheDistanceValue.vue')
+  },
 ]
 
 const router = createRouter({
   routes,
-  history: createWebHistory(import.meta.env.BASE_URL),
+  history: createWebHashHistory(),
 })
 
 router.afterEach((to) => {
