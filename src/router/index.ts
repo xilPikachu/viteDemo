@@ -58,6 +58,11 @@ const routes: RouteRecordRaw[] = [
     component: ()=>import('@/views/likou/slidingWindow/maxScore.vue')
   },
   {
+    path: '/binary',
+    name: 'BinaryIndex',
+    component: ()=>import('@/views/likou/binary/index.vue')
+  },
+  {
     path: '/binary/searchRange',
     name: 'SearchRange',
     component: ()=>import('@/views/likou/binary/searchRange.vue')
@@ -86,6 +91,51 @@ const routes: RouteRecordRaw[] = [
     path: '/binary/findTheDistanceValue',
     name: 'FindTheDistanceValue',
     component: ()=>import('@/views/likou/binary/findTheDistanceValue.vue')
+  },
+  {
+    path: '/binary/numSmallerByFrequency',
+    name: 'NumSmallerByFrequency',
+    component: ()=>import('@/views/likou/binary/numSmallerByFrequency.vue')
+  },
+  {
+    path: '/binary/successfulPairs',
+    name: 'SuccessfulPairs',
+    component: ()=>import('@/views/likou/binary/successfulPairs.vue')
+  },
+  {
+    path: '/binary/answerQueries',
+    name: 'AnswerQueries',
+    component: ()=>import('@/views/likou/binary/answerQueries.vue')
+  },
+  {
+    path: '/binary/rangeFreqQuery',
+    name: 'RangeFreqQuery',
+    component: ()=>import('@/views/likou/binary/rangeFreqQuery.vue')
+  },
+  {
+    path: '/binary/solveQueries',
+    name: 'SolveQueries',
+    component: ()=>import('@/views/likou/binary/solveQueries.vue')
+  },
+  {
+    path: '/binary/countFairPairs',
+    name: 'CountFairPairs',
+    component: ()=>import('@/views/likou/binary/countFairPairs.vue')
+  },
+  {
+    path: '/binary/snapshotArray',
+    name: 'SnapshotArray',
+    component: ()=>import('@/views/likou/binary/snapshotArray.vue')
+  },
+  {
+    path: '/binary/timeMap',
+    name: 'TimeMap',
+    component: ()=>import('@/views/likou/binary/timeMap.vue')
+  },
+  {
+    path: '/binary/router',
+    name: 'Router',
+    component: ()=>import('@/views/likou/binary/router.vue')
   },
 ]
 
