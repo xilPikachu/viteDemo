@@ -17,7 +17,10 @@ export default defineConfig({
     vue(),
     AutoImport({
       imports: ['vue', 'vue-router'],
-      dts: 'src/auto-imports.d.ts'
+      dts: 'src/auto-imports.d.ts',
+      dirs: [
+        './src/api/**'
+      ]
     })
   ],
 })

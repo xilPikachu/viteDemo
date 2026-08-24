@@ -137,6 +137,137 @@ const routes: RouteRecordRaw[] = [
     name: 'Router',
     component: ()=>import('@/views/likou/binary/router.vue')
   },
+  // 后续要重新写，二分定区间
+  {
+    path: '/binary/findClosestElements',
+    name: 'FindClosestElements',
+    component: ()=>import('@/views/likou/binary/findClosestElements.vue')
+  },
+  {
+    path: '/binary/minLengthAfterRemovals',
+    name: 'MinLengthAfterRemovals',
+    component: ()=>import('@/views/likou/binary/minLengthAfterRemovals.vue')
+  },
+  {
+    path: '/binary/findSpecialInteger',
+    name: 'FindSpecialInteger',
+    component: ()=>import('@/views/likou/binary/findSpecialInteger.vue')
+  },
+  {
+    path: '/binary/closestNodes',
+    name: 'ClosestNodes',
+    component: ()=>import('@/views/likou/binary/closestNodes.vue')
+  },
+  {
+    path: '/binary/maximumBeauty',
+    name: 'MaximumBeauty',
+    component: ()=>import('@/views/likou/binary/maximumBeauty.vue')
+  },
+  {
+    path: '/binary/topVotedCandidate',
+    name: 'TopVotedCandidate',
+    component: ()=>import('@/views/likou/binary/topVotedCandidate.vue')
+  },
+  {
+    path: '/binary/minimumTime',
+    name: 'MinimumTime',
+    component: ()=>import('@/views/likou/binary/minimumTime.vue')
+  },
+  {
+    path: '/binary/smallestDivisor',
+    name: 'SmallestDivisor',
+    component: ()=>import('@/views/likou/binary/smallestDivisor.vue')
+  },
+  {
+    path: '/binary/minSpeedOnTime',
+    name: 'MinSpeedOnTime',
+    component: ()=>import('@/views/likou/binary/minSpeedOnTime.vue')
+  },
+  {
+    path: '/binary/shipWithinDays',
+    name: 'ShipWithinDays',
+    component: ()=>import('@/views/likou/binary/shipWithinDays.vue')
+  },
+  {
+    path: '/binary/minEatingSpeed',
+    name: 'MinEatingSpeed',
+    component: ()=>import('@/views/likou/binary/minEatingSpeed.vue')
+  },
+  {
+    path: '/binary/maximumCandies',
+    name: 'MaximumCandies',
+    component: ()=>import('@/views/likou/binary/maximumCandies.vue')
+  },
+  {
+    path: '/binary/maximumRemovals',
+    name: 'MaximumRemovals',
+    component: ()=>import('@/views/likou/binary/maximumRemovals.vue')
+  },
+  {
+    path: '/binary/minAbsoluteSumDiff',
+    name: 'MinAbsoluteSumDiff',
+    component: ()=>import('@/views/likou/binary/minAbsoluteSumDiff.vue')
+  },
+  {
+    path: '/binary/getTriggerTime',
+    name: 'GetTriggerTime',
+    component: ()=>import('@/views/likou/binary/getTriggerTime.vue')
+  },
+  {
+    path: '/binary/minimumK',
+    name: 'MinimumK',
+    component: ()=>import('@/views/likou/binary/minimumK.vue')
+  },
+  {
+    path: '/binary/minNumberOfSeconds',
+    name: 'MinNumberOfSeconds',
+    component: ()=>import('@/views/likou/binary/minNumberOfSeconds.vue')
+  },
+  {
+    path: '/binary/minTime',
+    name: 'MinTime',
+    component: ()=>import('@/views/likou/binary/minTime.vue')
+  },
+  {
+    path: '/binary/findRadius',
+    name: 'FindRadius',
+    component: ()=>import('@/views/likou/binary/findRadius.vue')
+  },
+  {
+    path: '/binary/repairCars',
+    name: 'RepairCars',
+    component: ()=>import('@/views/likou/binary/repairCars.vue')
+  },
+  {
+    path: '/binary/minDays',
+    name: 'MinDays',
+    component: ()=>import('@/views/likou/binary/minDays.vue')
+  },
+  {
+    path: '/binary/separateSquares',
+    name: 'SeparateSquares',
+    component: ()=>import('@/views/likou/binary/separateSquares.vue')
+  },
+  {
+    path: '/binary/earliestSecondToMarkIndices',
+    name: 'EarliestSecondToMarkIndices',
+    component: ()=>import('@/views/likou/binary/earliestSecondToMarkIndices.vue')
+  },
+  {
+    path: '/binary/hIndex',
+    name: 'HIndex',
+    component: ()=>import('@/views/likou/binary/hIndex.vue')
+  },
+  {
+    path: '/binary/maxNumOfMarkedIndices',
+    name: 'MaxNumOfMarkedIndices',
+    component: ()=>import('@/views/likou/binary/maxNumOfMarkedIndices.vue')
+  },
+  {
+    path: '/binary/maximumLength',
+    name: 'maximumLength',
+    component: ()=>import('@/views/likou/binary/maximumLength.vue')
+  },
 ]
 
 const router = createRouter({
