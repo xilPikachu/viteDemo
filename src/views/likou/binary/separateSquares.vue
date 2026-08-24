@@ -1,0 +1,96 @@
+<script setup lang="ts">
+function separateSquares(squares: number[][]): number {
+    var MaxTop = -Infinity
+    var minBottom = Infinity
+    var totalArea = 0
+    for (let i = 0; i < squares.length; i++) {
+        const len = squares[i][2]
+        const yBottom = squares[i][1]
+        const yTop = len + yBottom
+        MaxTop = Math.max(MaxTop, yTop)
+        minBottom = Math.min(minBottom, yBottom)
+        totalArea += len * len
+    }
+    let left = minBottom * 100000
+    let right = MaxTop * 100000
+    while (left <= right) {
+        let mid = Math.floor((right + left) / 2)
+        if (getAreaBottom(squares, mid, totalArea)) left = mid + 1
+        else right = mid - 1
+    }
+
+    return left / 100000
+
+};
+function getAreaBottom(squares: number[][], y: number, totalArea: number) {
+    y = y / 100000
+    let sum = 0
+    for (let i = 0; i < squares.length; i++) {
+        const len = squares[i][2]
+        const yBottom = squares[i][1]
+        const yTop = len + yBottom
+        if (y < yBottom) continue
+        let height = Math.min(yTop - yBottom, y - yBottom)
+        sum += len * height
+    }
+    return totalArea >= sum * 2
+}
+var squares = [[0, 0, 1], [2, 2, 1]]
+squares = [[0, 0, 1], [2, 2, 1]]
+squares = [[0, 0, 2], [1, 1, 1]]
+// squares = [[0, 1000000000, 1000000]]
+const answer = separateSquares(squares)
+</script>
+<template>
+    {{ answer }}
+    <pre>
+3453. 分割正方形 I
+算术评级: 5
+第 150 场双周赛
+Q2
+ 同步题目状态
+
+1735
+相关标签
+premium lock icon
+相关企业
+提示
+给你一个二维整数数组 squares ，其中 squares[i] = [xi, yi, li] 表示一个与 x 轴平行的正方形的左下角坐标和正方形的边长。
+
+找到一个最小的 y 坐标，它对应一条水平线，该线需要满足它以上正方形的总面积 等于 该线以下正方形的总面积。
+
+答案如果与实际答案的误差在 10-5 以内，将视为正确答案。
+
+注意：正方形 可能会 重叠。重叠区域应该被 多次计数 。
+
+ 
+
+示例 1：
+
+输入： squares = [[0,0,1],[2,2,1]]
+
+输出： 1.00000
+
+解释：
+
+
+
+任何在 y = 1 和 y = 2 之间的水平线都会有 1 平方单位的面积在其上方，1 平方单位的面积在其下方。最小的 y 坐标是 1。
+
+示例 2：
+
+输入： squares = [[0,0,2],[1,1,1]]
+
+输出： 1.16667
+
+解释：
+
+
+
+面积如下：
+
+线下的面积：7/6 * 2 (红色) + 1/6 (蓝色) = 15/6 = 2.5。
+线上的面积：5/6 * 2 (红色) + 5/6 (蓝色) = 15/6 = 2.5。
+由于线以上和线以下的面积相等，输出为 7/6 = 1.16667。
+    </pre>
+</template>
